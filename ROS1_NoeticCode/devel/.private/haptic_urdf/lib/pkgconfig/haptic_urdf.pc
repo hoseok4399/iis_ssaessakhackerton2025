@@ -1,0 +1,8 @@
+prefix=/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_urdf
+
+Name: haptic_urdf
+Description: Description of haptic_urdf
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

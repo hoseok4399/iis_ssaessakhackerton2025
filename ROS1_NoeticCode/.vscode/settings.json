@@ -1,0 +1,15 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/devel/lib/python3/dist-packages",
+        "/home/hoseok/Desktop/Robotics-and-ROS-Learn-by-Doing-Manipulators-noetic/Section9-Build_the_Real_Robot/arduinobot_ws/devel/lib/python3/dist-packages",
+        "/home/hoseok/ws_moveit/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/devel/lib/python3/dist-packages",
+        "/home/hoseok/Desktop/Robotics-and-ROS-Learn-by-Doing-Manipulators-noetic/Section9-Build_the_Real_Robot/arduinobot_ws/devel/lib/python3/dist-packages",
+        "/home/hoseok/ws_moveit/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "ros.distro": "noetic"
+}

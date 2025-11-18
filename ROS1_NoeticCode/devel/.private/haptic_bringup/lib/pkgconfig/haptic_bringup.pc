@@ -1,0 +1,8 @@
+prefix=/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_bringup
+
+Name: haptic_bringup
+Description: Description of haptic_bringup
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

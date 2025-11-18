@@ -1,0 +1,5 @@
+haptic_remote
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_remote/cmake.lock /home/hoseok/Desktop/encouterhaptic/devel/./cmake.lock
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_remote/share/haptic_remote/cmake/haptic_remoteConfig.cmake /home/hoseok/Desktop/encouterhaptic/devel/share/haptic_remote/cmake/haptic_remoteConfig.cmake
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_remote/share/haptic_remote/cmake/haptic_remoteConfig-version.cmake /home/hoseok/Desktop/encouterhaptic/devel/share/haptic_remote/cmake/haptic_remoteConfig-version.cmake
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_remote/lib/pkgconfig/haptic_remote.pc /home/hoseok/Desktop/encouterhaptic/devel/lib/pkgconfig/haptic_remote.pc

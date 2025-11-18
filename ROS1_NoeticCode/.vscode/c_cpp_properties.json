@@ -1,0 +1,51 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/devel/include/**",
+        "/home/hoseok/Desktop/Robotics-and-ROS-Learn-by-Doing-Manipulators-noetic/Section9-Build_the_Real_Robot/arduinobot_ws/devel/include/**",
+        "/home/hoseok/ws_moveit/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/hoseok/Desktop/Robotics-and-ROS-Learn-by-Doing-Manipulators-noetic/Section9-Build_the_Real_Robot/arduinobot_ws/src/arduinobot_controller/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_planners/chomp/chomp_motion_planner/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/DynamixelSDK/ros/dynamixel_sdk/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/dynamixel-workbench/dynamixel_workbench_controllers/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/dynamixel-workbench/dynamixel_workbench_operators/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/dynamixel-workbench/dynamixel_workbench_toolbox/include/**",
+        "/home/hoseok/ws_moveit/src/geometric_shapes/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_planners/chomp/chomp_interface/include/**",
+        "/home/hoseok/ws_moveit/src/moveit_resources/prbt_ikfast_manipulator_plugin/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_ros/benchmarks/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_plugins/moveit_ros_control_interface/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_ros/move_group/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_ros/occupancy_map_monitor/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_ros/robot_interaction/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_ros/moveit_servo/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_setup_assistant/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_plugins/moveit_simple_controller_manager/include/**",
+        "/home/hoseok/ws_moveit/src/moveit_visual_tools/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/open_manipulator/open_manipulator_control_gui/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/open_manipulator/open_manipulator_controller/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/open_manipulator/open_manipulator_ikfast_plugin/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/open_manipulator/open_manipulator_libs/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/open_manipulator/open_manipulator_teleop/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_planners/pilz_industrial_motion_planner/include/**",
+        "/home/hoseok/ws_moveit/src/moveit/moveit_planners/pilz_industrial_motion_planner_testutils/include/**",
+        "/home/hoseok/Desktop/OpenManipualtor_Tutorial/src/robotis_manipulator/include/**",
+        "/home/hoseok/ws_moveit/src/rviz_visual_tools/include/**",
+        "/home/hoseok/ws_moveit/src/srdfdom/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

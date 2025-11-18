@@ -1,0 +1,11 @@
+moveit_setup_assistant_config:
+  URDF:
+    package: haptic_urdf
+    relative_path: urdf/haptic.urdf.xacro
+    xacro_args: ""
+  SRDF:
+    relative_path: config/hosoeokhaptic.srdf
+  CONFIG:
+    author_name: Hoseok Jung
+    author_email: hoseokj@stanford.edu
+    generated_timestamp: 1732952936

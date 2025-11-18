@@ -1,0 +1,30 @@
+<launch>
+    <!-- Load the robot_description parameter 
+    <param name="robot_description" command="$(find xacro)/xacro $(find haptic_urdf)/urdf/example_robot.urdf.xacro" />
+    -->
+
+    <!-- -->
+    <arg name="model" default="$(find haptic_urdf)/urdf/haptic.urdf.xacro"/>
+    <param name="robot_description" command="$(find xacro)/xacro --inorder $(arg model)" />
+
+    <!--
+    <param name="robot_description" command="xacro $(find haptic_urdf)/urdf/haptic.urdf.xacro" />    
+    -->
+    
+    <!-- Launch the joint_state_publisher_gui -->
+    <node name="joint_state_publisher_gui" pkg="joint_state_publisher_gui" type="joint_state_publisher_gui" output="screen">
+        <env name="DISPLAY" value=":0" />
+        
+    </node>
+
+    <!-- Launch the robot_state_publisher -->
+    <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+
+    <!-- Launch RViz -->
+    <node name="rviz" pkg="rviz" type="rviz"  args="-d $(find haptic_urdf)/rviz/hapticbot.rviz"/>
+    
+    <!-- test-->
+    <!--
+    <node name="rviz" pkg="rviz" type="rviz" args="-d $(find haptic_urdf)/rviz/example_robot.rviz" />
+    -->
+</launch>

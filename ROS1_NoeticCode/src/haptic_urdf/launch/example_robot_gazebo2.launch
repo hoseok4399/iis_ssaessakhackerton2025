@@ -1,0 +1,28 @@
+<launch>
+    <!-- Load robot_description -->
+    <param name="robot_description" command="xacro $(find haptic_urdf)/urdf/example_robot_combined.urdf.xacro" />
+
+    <!-- Use simulation time -->
+    <param name="use_sim_time" value="true" />
+
+    <!-- Launch Gazebo -->
+    <include file="$(find gazebo_ros)/launch/empty_world.launch">
+        <arg name="paused" value="false" />
+        <arg name="use_sim_time" value="true" />
+        <arg name="gui" value="true" />
+    </include>
+
+    <!-- Spawn robot in Gazebo -->
+    <node name="urdf_spawner" pkg="gazebo_ros" type="spawn_model"
+          args="-unpause -urdf -model robot -param robot_description" output="screen" />
+
+    <rosparam file="$(find haptic_urdf)/config/controllers.yaml" command="load" />
+
+    <node name="controller_spawner" pkg="controller_manager" type="spawner"
+        args="slider_joint_controller arm_joint_controller joint_state_controller" output="screen" />
+    
+    <!-- Launch the robot_state_publisher 
+    <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher" />-->
+
+    <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+</launch>

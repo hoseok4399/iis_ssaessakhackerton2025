@@ -1,0 +1,11 @@
+joint_state_controller:
+  type: joint_state_controller/JointStateController
+  publish_rate: 50  
+
+slider_joint_controller:
+  type: "effort_controllers/JointEffortController"
+  joint: "slider_joint"
+
+arm_joint_controller:
+  type: "effort_controllers/JointEffortController"
+  joint: "arm_joint"

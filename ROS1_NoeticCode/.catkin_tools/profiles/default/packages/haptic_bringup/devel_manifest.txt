@@ -1,0 +1,5 @@
+haptic_bringup
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_bringup/cmake.lock /home/hoseok/Desktop/encouterhaptic/devel/./cmake.lock
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_bringup/share/haptic_bringup/cmake/haptic_bringupConfig-version.cmake /home/hoseok/Desktop/encouterhaptic/devel/share/haptic_bringup/cmake/haptic_bringupConfig-version.cmake
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_bringup/share/haptic_bringup/cmake/haptic_bringupConfig.cmake /home/hoseok/Desktop/encouterhaptic/devel/share/haptic_bringup/cmake/haptic_bringupConfig.cmake
+/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_bringup/lib/pkgconfig/haptic_bringup.pc /home/hoseok/Desktop/encouterhaptic/devel/lib/pkgconfig/haptic_bringup.pc

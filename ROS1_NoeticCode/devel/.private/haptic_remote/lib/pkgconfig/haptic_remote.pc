@@ -1,0 +1,8 @@
+prefix=/home/hoseok/Desktop/encouterhaptic/devel/.private/haptic_remote
+
+Name: haptic_remote
+Description: Description of haptic_remote
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
